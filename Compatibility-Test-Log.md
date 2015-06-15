@@ -22,7 +22,7 @@
 |                           |Omni(1394)|Premium 1.5A(Parport)  | 
 |---------------------------|:-------:  |:--------------------:|
 |NEXT-1394NEC PCI           | **Good**  |  None                |
-|Built-in parport(GA-P85-D3)| None      | **Good**             |
+|On-Board parport(GA-P85-D3)| None      | **Good**             |
 
 
 #### Note
@@ -66,7 +66,7 @@ make: *** [ShapeManipulation] Error 1
 |                           |Omni(1394)|Premium 1.5A(Parport)   |
 |---------------------------|:-------:  |:--------------------:  |
 |NEXT-1394NEC PCI           | **Good**  |  None                  | 
-|Built-in parport(GA-P85-D3)| None      | **Good**               | 
+|On-Board parport(GA-P85-D3)| None      | **Good**               | 
 
 #### Note
 
@@ -329,7 +329,7 @@ $  lspci -v
 |                           |Omni(1394)|Premium 1.5A(Parport)  | 
 |---------------------------|:-------:  |:--------------------:|
 |NEXT-1394NEC PCI           | **Good**  |  None                |
-|Built-in parport(GA-P85-D3)| None      | **Good**             |
+|On-Board parport(GA-P85-D3)| None      | **Good**             |
 
 #### Note
 
