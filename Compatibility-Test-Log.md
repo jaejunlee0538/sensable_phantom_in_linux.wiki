@@ -1,6 +1,6 @@
-### 2015/6/15
+# 2015/6/15
 
-# System Specification
+#### System Specification
 
 **OS version**
 
@@ -15,7 +15,7 @@
 |GPU        |Gallium 0.4 on NV92                        |
 |MainBoard  |GIGABYTE GA-P85-D3                         |
 
-### Note
+#### Note
 
 Some example codes couldn't be built with `DSO missing` error.
 
