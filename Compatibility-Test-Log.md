@@ -324,7 +324,13 @@ $  lspci -v
 |GPU        |Gallium 0.4 on NV92                        |
 |MainBoard  |GIGABYTE GA-P85-D3                         |
 
+**Communication Devices Compatibility**
+
+|                           |Omni(1394)|Premium 1.5A(Parport)  | 
+|---------------------------|:-------:  |:--------------------:|
+|NEXT-1394NEC PCI           | **Good**  |  None                |
+|Built-in parport(GA-P85-D3)| None      | **Good**             |
+
 #### Note
 
 Some example codes couldn't be built with `DSO missing` error.
-
